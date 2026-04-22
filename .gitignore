@@ -1,0 +1,32 @@
+# Videos
+*.mp4
+*.avi
+*.mov
+*.mkv
+data/dataset/videos/
+
+# Models
+*.pt
+*.onnx
+
+# Database
+*.db
+*.sqlite
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+
+# IDEs and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Gemini / AI tools
+.gemini/
